@@ -1,9 +1,9 @@
 {
   "username": "heyimcarlos",
   "year": 2026,
-  "fetchedAt": "2026-12-09T00:08:15.781Z",
+  "fetchedAt": "2026-12-10T04:15:53.398Z",
   "source": "github-html",
-  "summary": "5,902 contributions in 2026",
+  "summary": "6,030 contributions in 2026",
   "weekCount": 53,
   "months": [
     {
@@ -237,7 +237,7 @@
         "date": "2026-06-28",
         "day": 0,
         "week": 26,
-        "level": 3,
+        "level": 2,
         "label": "58 contributions on June 28th."
       },
       {
@@ -251,7 +251,7 @@
         "date": "2026-07-12",
         "day": 0,
         "week": 28,
-        "level": 3,
+        "level": 2,
         "label": "54 contributions on July 12th."
       },
       {
@@ -377,7 +377,7 @@
         "date": "2026-11-15",
         "day": 0,
         "week": 46,
-        "level": 4,
+        "level": 3,
         "label": "88 contributions on November 15th."
       },
       {
@@ -391,7 +391,7 @@
         "date": "2026-11-29",
         "day": 0,
         "week": 48,
-        "level": 2,
+        "level": 1,
         "label": "29 contributions on November 29th."
       },
       {
@@ -632,7 +632,7 @@
         "date": "2026-07-27",
         "day": 1,
         "week": 30,
-        "level": 4,
+        "level": 3,
         "label": "86 contributions on July 27th."
       },
       {
@@ -737,7 +737,7 @@
         "date": "2026-11-09",
         "day": 1,
         "week": 45,
-        "level": 3,
+        "level": 2,
         "label": "58 contributions on November 9th."
       },
       {
@@ -894,7 +894,7 @@
         "date": "2026-04-14",
         "day": 2,
         "week": 15,
-        "level": 2,
+        "level": 1,
         "label": "27 contributions on April 14th."
       },
       {
@@ -1132,7 +1132,7 @@
         "date": "2026-12-08",
         "day": 2,
         "week": 49,
-        "level": 3,
+        "level": 2,
         "label": "55 contributions on December 8th."
       },
       {
@@ -1226,7 +1226,7 @@
         "date": "2026-03-11",
         "day": 3,
         "week": 10,
-        "level": 3,
+        "level": 2,
         "label": "59 contributions on March 11th."
       },
       {
@@ -1296,7 +1296,7 @@
         "date": "2026-05-20",
         "day": 3,
         "week": 20,
-        "level": 2,
+        "level": 1,
         "label": "27 contributions on May 20th."
       },
       {
@@ -1373,7 +1373,7 @@
         "date": "2026-08-05",
         "day": 3,
         "week": 31,
-        "level": 2,
+        "level": 1,
         "label": "27 contributions on August 5th."
       },
       {
@@ -1478,7 +1478,7 @@
         "date": "2026-11-18",
         "day": 3,
         "week": 46,
-        "level": 3,
+        "level": 2,
         "label": "55 contributions on November 18th."
       },
       {
@@ -1499,8 +1499,8 @@
         "date": "2026-12-09",
         "day": 3,
         "week": 49,
-        "level": 0,
-        "label": "No contributions on December 9th."
+        "level": 4,
+        "label": "121 contributions on December 9th."
       },
       {
         "date": "2026-12-16",
@@ -1725,7 +1725,7 @@
         "date": "2026-07-16",
         "day": 4,
         "week": 28,
-        "level": 3,
+        "level": 2,
         "label": "60 contributions on July 16th."
       },
       {
@@ -1872,8 +1872,8 @@
         "date": "2026-12-10",
         "day": 4,
         "week": 49,
-        "level": 0,
-        "label": "No contributions on December 10th."
+        "level": 1,
+        "label": "7 contributions on December 10th."
       },
       {
         "date": "2026-12-17",
@@ -1972,7 +1972,7 @@
         "date": "2026-03-13",
         "day": 5,
         "week": 10,
-        "level": 2,
+        "level": 1,
         "label": "30 contributions on March 13th."
       },
       {
@@ -2007,7 +2007,7 @@
         "date": "2026-04-17",
         "day": 5,
         "week": 15,
-        "level": 2,
+        "level": 1,
         "label": "27 contributions on April 17th."
       },
       {
@@ -2063,7 +2063,7 @@
         "date": "2026-06-12",
         "day": 5,
         "week": 23,
-        "level": 4,
+        "level": 3,
         "label": "82 contributions on June 12th."
       },
       {
@@ -2224,7 +2224,7 @@
         "date": "2026-11-20",
         "day": 5,
         "week": 46,
-        "level": 3,
+        "level": 2,
         "label": "55 contributions on November 20th."
       },
       {
@@ -2430,7 +2430,7 @@
         "date": "2026-06-13",
         "day": 6,
         "week": 23,
-        "level": 3,
+        "level": 2,
         "label": "55 contributions on June 13th."
       },
       {
